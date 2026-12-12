@@ -1,5 +1,5 @@
 {
- "key": "c2362edd",
+ "key": "67e2fc",
  "stars": 0,
  "contributions": 7,
  "repos": 6,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
